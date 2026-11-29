@@ -1,0 +1,5 @@
+config.php
+/assets/img/pergunta-*
+/tests/resultados/
+*.log
+.DS_Store
