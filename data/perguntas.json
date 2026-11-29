@@ -1,0 +1,302 @@
+[
+  {
+    "numero": 1,
+    "categoria": "Que peça é esta?",
+    "pergunta": "Que peça é esta?",
+    "imagem": "assets/img/memoria-ram.png",
+    "alternativas": {
+      "A": "Placa de vídeo",
+      "B": "Memória RAM",
+      "C": "SSD M.2",
+      "D": "Fonte"
+    },
+    "correta": "B",
+    "explicacao": "Memória RAM: guarda os dados que o computador está usando agora e se apaga quando ele desliga. Em inglês, “Random Access Memory”.",
+    "tempo_segundos": 25
+  },
+  {
+    "numero": 2,
+    "categoria": "Inglês técnico",
+    "pergunta": "A tela mostra “No bootable device”. O que significa?",
+    "imagem": null,
+    "alternativas": {
+      "A": "Nenhum dispositivo de inicialização encontrado",
+      "B": "Dispositivo sem bateria",
+      "C": "Teclado desconectado",
+      "D": "Memória cheia"
+    },
+    "correta": "A",
+    "explicacao": "Pista para o técnico: conferir o disco e a ordem de boot (Boot Priority) no Setup.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 3,
+    "categoria": "Manutenção na prática",
+    "pergunta": "Antes de abrir o gabinete para fazer manutenção, o que fazer primeiro?",
+    "imagem": null,
+    "alternativas": {
+      "A": "Ligar o computador para testar",
+      "B": "Desligar e tirar o cabo da tomada",
+      "C": "Remover o HD",
+      "D": "Soprar dentro da fonte"
+    },
+    "correta": "B",
+    "explicacao": "Segurança em primeiro lugar: computador desligado e fora da tomada antes de mexer em qualquer peça.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 4,
+    "categoria": "Atendimento",
+    "pergunta": "Um cliente chega nervoso com o notebook que não liga. Qual a melhor primeira atitude?",
+    "imagem": null,
+    "alternativas": {
+      "A": "Começar a desmontar na frente dele",
+      "B": "Ouvir com calma e perguntar o que aconteceu",
+      "C": "Dizer que a culpa é dele",
+      "D": "Pedir para voltar outro dia"
+    },
+    "correta": "B",
+    "explicacao": "Escuta ativa: deixar o cliente falar e fazer perguntas. A pista do defeito muitas vezes está na conversa.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 5,
+    "categoria": "Que peça é esta?",
+    "pergunta": "Que peça é esta?",
+    "imagem": "assets/img/processador.png",
+    "alternativas": {
+      "A": "Processador",
+      "B": "Chip de memória",
+      "C": "Cooler",
+      "D": "Bateria da placa-mãe"
+    },
+    "correta": "A",
+    "explicacao": "Processador (CPU, “Central Processing Unit”): executa as instruções dos programas. Vai encaixado no soquete da placa-mãe.",
+    "tempo_segundos": 25
+  },
+  {
+    "numero": 6,
+    "categoria": "Inglês técnico",
+    "pergunta": "No Setup da BIOS, a opção “Disabled” quer dizer:",
+    "imagem": null,
+    "alternativas": {
+      "A": "Ativado",
+      "B": "Danificado",
+      "C": "Desativado",
+      "D": "Desconectado"
+    },
+    "correta": "C",
+    "explicacao": "Enabled = ativado, Disabled = desativado.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 7,
+    "categoria": "Hardware",
+    "pergunta": "Qual peça guarda seus arquivos mesmo com o computador desligado?",
+    "imagem": null,
+    "alternativas": {
+      "A": "Memória RAM",
+      "B": "SSD",
+      "C": "Processador",
+      "D": "Cooler"
+    },
+    "correta": "B",
+    "explicacao": "SSD e HD são armazenamento permanente. A RAM perde o conteúdo quando o computador desliga.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 8,
+    "categoria": "Manutenção na prática",
+    "pergunta": "Para que serve a pulseira antiestática?",
+    "imagem": null,
+    "alternativas": {
+      "A": "Medir a temperatura do processador",
+      "B": "Evitar que a eletricidade do corpo danifique as peças",
+      "C": "Prender os cabos dentro do gabinete",
+      "D": "Deixar o computador mais rápido"
+    },
+    "correta": "B",
+    "explicacao": "Descarga eletrostática pode queimar componentes. A pulseira (ou tocar em uma parte metálica aterrada) evita isso. É um indicador da UC1.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 9,
+    "categoria": "Que peça é esta?",
+    "pergunta": "Que peça é esta (aberta)?",
+    "imagem": "assets/img/hd-aberto.png",
+    "alternativas": {
+      "A": "Cooler",
+      "B": "Leitor de DVD",
+      "C": "HD (disco rígido)",
+      "D": "Fonte"
+    },
+    "correta": "C",
+    "explicacao": "HD: guarda dados em discos magnéticos que giram, lidos por um braço com cabeças de leitura. É mais lento que o SSD.",
+    "tempo_segundos": 25
+  },
+  {
+    "numero": 10,
+    "categoria": "Inglês técnico",
+    "pergunta": "O comando “chkdsk” vem de qual expressão em inglês?",
+    "imagem": null,
+    "alternativas": {
+      "A": "change desk",
+      "B": "check disk",
+      "C": "check desktop",
+      "D": "chip disk"
+    },
+    "correta": "B",
+    "explicacao": "check disk: verifica e corrige erros no disco.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 11,
+    "categoria": "Atendimento",
+    "pergunta": "Durante o conserto, você encontra fotos pessoais no computador do cliente. O que fazer?",
+    "imagem": null,
+    "alternativas": {
+      "A": "Mostrar a um colega",
+      "B": "Copiar para um pendrive",
+      "C": "Manter o sigilo e não abrir",
+      "D": "Apagar para liberar espaço"
+    },
+    "correta": "C",
+    "explicacao": "Sigilo no tratamento de dados é atitude obrigatória do técnico.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 12,
+    "categoria": "Que peça é esta?",
+    "pergunta": "Que peça é esta?",
+    "imagem": "assets/img/fonte.png",
+    "alternativas": {
+      "A": "Placa-mãe",
+      "B": "Fonte de alimentação",
+      "C": "Gabinete",
+      "D": "Estabilizador"
+    },
+    "correta": "B",
+    "explicacao": "Fonte: converte a energia da tomada e distribui para as peças pelos cabos coloridos. Em inglês, “Power Supply Unit” (PSU).",
+    "tempo_segundos": 25
+  },
+  {
+    "numero": 13,
+    "categoria": "Manutenção na prática",
+    "pergunta": "O computador liga, apita e não mostra imagem. Qual é uma causa muito comum para conferir primeiro?",
+    "imagem": null,
+    "alternativas": {
+      "A": "Memória RAM mal encaixada",
+      "B": "Mouse desconectado",
+      "C": "Caixa de som desligada",
+      "D": "Papel de parede corrompido"
+    },
+    "correta": "A",
+    "explicacao": "Os bipes na inicialização indicam falha detectada no autoteste. Memória mal encaixada ou com mau contato é uma das causas mais comuns.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 14,
+    "categoria": "Inglês técnico",
+    "pergunta": "A mensagem “Low battery” significa:",
+    "imagem": null,
+    "alternativas": {
+      "A": "Bateria fraca",
+      "B": "Bateria nova",
+      "C": "Carregador ligado",
+      "D": "Bateria superaquecida"
+    },
+    "correta": "A",
+    "explicacao": "Low = baixa, battery = bateria.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 15,
+    "categoria": "Que peça é esta?",
+    "pergunta": "Que peça é esta?",
+    "imagem": "assets/img/placa-de-video.png",
+    "alternativas": {
+      "A": "Fonte",
+      "B": "Placa de rede",
+      "C": "Placa de vídeo",
+      "D": "Processador"
+    },
+    "correta": "C",
+    "explicacao": "Placa de vídeo (GPU): gera as imagens da tela. Encaixa no slot PCI Express da placa-mãe.",
+    "tempo_segundos": 25
+  },
+  {
+    "numero": 16,
+    "categoria": "Atendimento",
+    "pergunta": "Qual o melhor jeito de explicar o defeito ao cliente?",
+    "imagem": null,
+    "alternativas": {
+      "A": "Usar o máximo de termos técnicos",
+      "B": "Linguagem clara, com problema, solução e prazo",
+      "C": "Não explicar, só passar o preço",
+      "D": "Mandar ele pesquisar na internet"
+    },
+    "correta": "B",
+    "explicacao": "Comunicação assertiva: claro, direto e sem “tecniquês”.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 17,
+    "categoria": "Inglês técnico",
+    "pergunta": "“Backup” é:",
+    "imagem": null,
+    "alternativas": {
+      "A": "Reiniciar o computador",
+      "B": "Uma cópia de segurança dos dados",
+      "C": "Formatar o disco",
+      "D": "Atualizar o sistema"
+    },
+    "correta": "B",
+    "explicacao": "Fazer backup é um dos indicadores da UC3: antes de mexer no disco, salve os dados do cliente.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 18,
+    "categoria": "Que peça é esta?",
+    "pergunta": "Que peça é esta?",
+    "imagem": "assets/img/ssd-m2.png",
+    "alternativas": {
+      "A": "Pente de memória",
+      "B": "SSD M.2",
+      "C": "Placa de som",
+      "D": "Pendrive"
+    },
+    "correta": "B",
+    "explicacao": "SSD M.2: armazenamento rápido em formato de “palito”, encaixado direto na placa-mãe.",
+    "tempo_segundos": 25
+  },
+  {
+    "numero": 19,
+    "categoria": "Manutenção na prática",
+    "pergunta": "Qual conector liga o computador à rede por cabo?",
+    "imagem": null,
+    "alternativas": {
+      "A": "HDMI",
+      "B": "VGA",
+      "C": "RJ-45",
+      "D": "USB-C"
+    },
+    "correta": "C",
+    "explicacao": "RJ-45 é o conector do cabo de rede (par trançado). Configurar e testar a rede SOHO faz parte da UC2.",
+    "tempo_segundos": 30
+  },
+  {
+    "numero": 20,
+    "categoria": "Curso",
+    "pergunta": "O Projeto Integrador (UC4) integra quais unidades curriculares?",
+    "imagem": null,
+    "alternativas": {
+      "A": "Só a UC1",
+      "B": "UC1 e UC2",
+      "C": "UC2 e UC3",
+      "D": "UC1, UC2 e UC3"
+    },
+    "correta": "D",
+    "explicacao": "O Projeto Integrador junta montagem, instalação e manutenção em uma proposta só.",
+    "tempo_segundos": 30
+  }
+]
