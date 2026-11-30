@@ -171,3 +171,76 @@ main { padding: 20px; max-width: 1400px; margin: 0 auto; }
 .login-caixa form { display: flex; flex-direction: column; gap: 10px; }
 .login-caixa label { font-weight: 600; }
 .alerta.erro { color: var(--perigo); font-weight: 600; }
+
+/* ---------- Celular (até 700 px) ---------- */
+@media (max-width: 700px) {
+  body { font-size: 16px; }
+  .a-topo { padding: 8px 12px 0; gap: 4px 12px; }
+  .a-marca { font-size: 1.15rem; }
+  .a-marca span { display: none; }
+  .a-links { margin-left: auto; gap: 12px; font-size: .95rem; }
+  .a-abas {
+    order: 3;
+    flex: 0 0 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    margin: 0 -12px;
+    padding: 4px 12px 8px;
+  }
+  .a-abas::-webkit-scrollbar { display: none; }
+  .a-abas button { flex: 0 0 auto; white-space: nowrap; padding: 8px 12px; }
+
+  main { padding: 12px; }
+  .a-cartao { padding: 14px 12px; border-radius: 10px; margin-bottom: 12px; }
+  .a-grade { gap: 12px; }
+  .a-estado-linha { font-size: 1.05rem; }
+  .a-contagem { gap: 12px; flex-wrap: wrap; }
+  .a-perg-txt { font-size: 1.05rem; }
+
+  .a-botoes { gap: 8px; }
+  .a-botoes .btn { min-height: 56px; font-size: .95rem; padding: 8px 10px; line-height: 1.2; }
+  kbd { display: none; }
+
+  /* Placar: só posição, equipe, pontos e +1/−1 */
+  #j-placar td:nth-child(3), #j-placar td:nth-child(4),
+  #aba-jogo thead th:nth-child(3), #aba-jogo thead th:nth-child(4) { display: none; }
+  .a-tabela th, .a-tabela td { padding: 8px 4px; }
+  #j-placar td:nth-child(2) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 40vw; }
+  #j-placar td:nth-child(5) { font-size: .9rem; }
+
+  /* Perguntas: cada linha vira um cartão */
+  #aba-perguntas thead { display: none; }
+  #lista-perguntas, #lista-perguntas tr, #lista-perguntas td { display: block; }
+  #lista-perguntas tr {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 4px 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--borda);
+  }
+  #lista-perguntas td { border: 0; padding: 0; }
+  #lista-perguntas td:nth-child(1) { font-family: var(--titulo); font-size: 1.2rem; grid-row: span 2; }
+  #lista-perguntas td:nth-child(2) { color: var(--texto2); font-size: .9rem; }
+  #lista-perguntas td:nth-child(6) { grid-row: span 2; }
+  #lista-perguntas td:nth-child(3) { grid-column: 2 / 3; font-weight: 600; }
+  #lista-perguntas td:nth-child(4) { grid-column: 1 / -1; color: var(--certo); font-weight: 600; }
+  #lista-perguntas td:nth-child(4)::before { content: "Certa: "; color: var(--texto2); font-weight: 400; }
+  #lista-perguntas td:nth-child(5), #lista-perguntas td:nth-child(7) { display: inline; font-size: .9rem; color: var(--texto2); }
+  #lista-perguntas td:nth-child(5) { grid-column: 1 / 3; }
+  #lista-perguntas td:nth-child(7) { grid-column: 3; text-align: right; }
+  #lista-perguntas td:nth-child(7)::before { content: "Ativa: "; }
+  #lista-perguntas td.acoes { grid-column: 1 / -1; display: flex; gap: 6px; flex-wrap: wrap; }
+  #lista-perguntas td.acoes .btn { margin: 0; flex: 1 1 auto; min-height: 40px; }
+  #lista-perguntas tr.inativa td { opacity: .55; }
+
+  /* Formulários: campos ocupam a largura toda; 16 px evita zoom no iPhone */
+  input, select, textarea { font-size: 16px; max-width: 100%; }
+  .a-linha label { flex: 1 1 140px; }
+  .a-linha label input, .a-linha label select { width: 100%; }
+  .a-linha > .btn { flex: 1 1 auto; }
+  .a-equipes { grid-template-columns: 1fr; }
+  .a-equipe li select { max-width: 110px; font-size: 15px; }
+  .a-equipe li .btn-mini { min-width: 40px; min-height: 40px; }
+}
