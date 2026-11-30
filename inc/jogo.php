@@ -562,6 +562,17 @@ function estado_telao(): array
     if (in_array($estado, ['revelada', 'placar', 'fim'], true)) {
         $out['placar'] = placar_com_variacao();
     }
+    if ($estado === 'fim') {
+        // No pódio, mostra quem é de cada equipe.
+        $membros = [];
+        foreach (q_todos('SELECT nome, equipe_id FROM participantes ORDER BY nome') as $p) {
+            $membros[(int) $p['equipe_id']][] = $p['nome'];
+        }
+        foreach ($out['placar'] as &$l) {
+            $l['membros_nomes'] = $membros[$l['id']] ?? [];
+        }
+        unset($l);
+    }
     return $out;
 }
 

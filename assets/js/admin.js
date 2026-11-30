@@ -307,8 +307,13 @@
   });
 
   $('btn-apagar').addEventListener('click', function () {
-    var r = prompt('Isso apaga TODOS os alunos e respostas. Digite APAGAR para confirmar.');
-    if (r === 'APAGAR') { executar('apagar_dados', {}, 'Dados dos alunos apagados.'); }
+    var r = prompt('Isso apaga TODOS os alunos e respostas (as perguntas ficam). Digite APAGAR para confirmar.');
+    if (r === null) { return; }
+    if (r.trim().toUpperCase() === 'APAGAR') {
+      executar('apagar_dados', {}, 'Dados dos alunos apagados.').then(function () { chaveEquipes = ''; atualizar(); });
+    } else {
+      avisar('Nada foi apagado: digite APAGAR para confirmar.', true);
+    }
   });
 
   // Atalhos: → próxima, Espaço revelar, P placar.

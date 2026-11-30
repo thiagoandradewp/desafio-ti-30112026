@@ -301,9 +301,13 @@
       quem.appendChild(el('strong', null, e.nome));
       quem.appendChild(el('span', null, e.pontos.toLocaleString('pt-BR') + ' pontos · ' + e.acertos + (e.acertos === 1 ? ' acerto' : ' acertos')));
       deg.appendChild(quem);
-      var bloco = el('div', 'bloco', e.posicao + 'º');
+      var bloco = el('div', 'bloco');
       bloco.style.background = e.cor;
       bloco.style.color = corTexto(e.cor);
+      bloco.appendChild(el('span', 'lugar', e.posicao + 'º'));
+      var ul = el('ul', 'membros');
+      (e.membros_nomes || []).forEach(function (n) { ul.appendChild(el('li', null, n)); });
+      bloco.appendChild(ul);
       deg.appendChild(bloco);
       podio.appendChild(deg);
     });
